@@ -1,0 +1,19 @@
+[safe]
+	directory = /home/Program/chromeExtenshion/eveeve
+	directory = /home/Program/algomatic/llmStudio/recruitxpressServer
+	directory = /home/Program/algomatic/llmStudio/recruitxpress
+[user]
+	email = tomoki2757@gmail.com
+	name = tomolld
+[init]
+	defaultBranch = main
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[fetch]
+	prune = true
+[alias]
+	clean-gone = !git fetch --prune && git for-each-ref --format \"%(refname:short) %(upstream:track)\" refs/heads | awk '$2 == \"[gone]\" {print $1}' | xargs -r git branch -D

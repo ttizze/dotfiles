@@ -1,0 +1,306 @@
+# Powerlevel10k の即時プロンプトを有効化します（~/.zshrc の上部に配置推奨）。
+# パスワード入力や [y/n] 確認など、コンソール入力を要する初期化コードは必ずこのブロックより上に置き、
+# それ以外は下に置いてください。
+if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
+  source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
+fi
+
+# bash から移行した場合、$PATH を調整する必要があるかもしれません。
+# 例: export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
+
+# ポータブル化の要点:
+# - 絶対パスは使わない
+# - あるものだけ読み込む（存在チェック）
+# - PATH 追加は冪等に行う
+
+# Oh My Zsh の配置先（環境変数で上書き可）
+export ZSH="${ZSH:-$HOME/.oh-my-zsh}"
+
+# 読み込むテーマ名を設定します。"random" にすると Oh My Zsh 読み込み時に毎回ランダムで選ばれます。
+# その場合、どのテーマが選ばれたかは `echo $RANDOM_THEME` で確認できます。
+# テーマ一覧: https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
+# 共通ヘルパー: 未インストールなら対話で確認→clone（対話シェルのみ）
+_omz_prompt_clone() {
+  local dest="$1" repo="$2" label="$3"
+  [[ -d "$dest" ]] && return 0
+  if [[ -o interactive ]] && command -v git >/dev/null 2>&1 && [[ -t 1 ]]; then
+    if read -q "_ans?$label が見つかりません。インストールしますか？ [y/N] " < /dev/tty; then
+      echo
+      mkdir -p "$(dirname "$dest")"
+      GIT_TERMINAL_PROMPT=0 git clone --depth=1 "$repo" "$dest" >/dev/null 2>&1 || true
+    else
+      echo
+    fi
+  fi
+}
+
+# まず Oh My Zsh 本体の有無を確認（初回のみ確認プロンプト）
+_omz_prompt_clone "${ZSH}" \
+  https://github.com/ohmyzsh/ohmyzsh.git "Oh My Zsh (core)"
+
+# よく使うテーマ/プラグインの有無を確認（初回のみ確認プロンプト）
+_omz_prompt_clone "${ZSH_CUSTOM:-$ZSH/custom}/themes/powerlevel10k" \
+  https://github.com/romkatv/powerlevel10k.git "powerlevel10k (theme)"
+_omz_prompt_clone "${ZSH_CUSTOM:-$ZSH/custom}/plugins/zsh-autosuggestions" \
+  https://github.com/zsh-users/zsh-autosuggestions.git "zsh-autosuggestions (plugin)"
+_omz_prompt_clone "${ZSH_CUSTOM:-$ZSH/custom}/plugins/zsh-syntax-highlighting" \
+  https://github.com/zsh-users/zsh-syntax-highlighting.git "zsh-syntax-highlighting (plugin)"
+
+# powerlevel10k があれば使い、無ければデフォルトにフォールバック
+if [ -d "${ZSH_CUSTOM:-$ZSH/custom}/themes/powerlevel10k" ] || [ -d "$ZSH/themes/powerlevel10k" ]; then
+  ZSH_THEME="powerlevel10k/powerlevel10k"
+else
+  ZSH_THEME="${ZSH_THEME:-robbyrussell}"
+fi
+if command -v zoxide >/dev/null 2>&1; then
+  plugins=(
+    git
+    zsh-autosuggestions
+    zsh-syntax-highlighting
+  )
+else
+  plugins=(
+    git
+    z
+    zsh-autosuggestions
+    zsh-syntax-highlighting
+  )
+fi
+
+# サジェストの色を見やすく
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=cyan'
+
+# 履歴の保存数
+HISTSIZE=10000
+SAVEHIST=10000
+HISTFILE=~/.zsh_history
+
+# 補完候補をメニュー表示
+zstyle ':completion:*' menu select
+
+# cdしたら自動でls
+function chpwd() { ls; }
+
+# ランダム読み込み時に選択対象とするテーマの一覧。
+# ZSH_THEME=random のとき、この一覧から選ばれます（$ZSH/themes/ ではなく）。
+# 空配列にすると効果はありません。
+# ZSH_THEME_RANDOM_CANDIDATES=( "robbyrussell" "agnoster" )
+
+# 大文字小文字を区別した補完を使う場合は以下の行のコメントを外してください。
+# CASE_SENSITIVE="true"
+
+# ハイフン非感知の補完を使う場合は以下の行のコメントを外してください。
+# 大文字小文字の区別はオフである必要があります。'_' と '-' が同一視されます。
+# HYPHEN_INSENSITIVE="true"
+
+# 自動アップデートの挙動を変更するには以下のいずれかを有効にしてください。
+# zstyle ':omz:update' mode disabled  # 自動更新を無効化
+# zstyle ':omz:update' mode auto      # 確認せず自動更新
+# zstyle ':omz:update' mode reminder  # 時期が来たら通知のみ
+
+# 自動更新の頻度（日数）を変更するには以下を有効にしてください。
+# zstyle ':omz:update' frequency 13
+
+# URL などのペーストが崩れる場合は以下を有効にしてください。
+# DISABLE_MAGIC_FUNCTIONS="true"
+
+# ls の色付けを無効化するには以下を有効にしてください。
+# DISABLE_LS_COLORS="true"
+
+# ターミナルタイトルの自動設定を無効化するには以下を有効にしてください。
+# DISABLE_AUTO_TITLE="true"
+
+# コマンドの自動補正を有効にするには以下を有効にしてください。
+# ENABLE_CORRECTION="true"
+
+# 補完待ちの間にドットを表示するには以下を有効にしてください。
+# デフォルトの赤いドット以外を表示する文字列へ変更も可能です。
+# 例: COMPLETION_WAITING_DOTS="%F{yellow}waiting...%f"
+# 注意: zsh 5.7.1 未満では複数行プロンプトで問題を引き起こすことがあります（#5765）。
+# COMPLETION_WAITING_DOTS="true"
+
+# VCS で未追跡ファイルを dirty として扱わないようにする場合は以下を有効にしてください。
+# 大規模リポジトリでのステータスチェックが大幅に高速化されます。
+# DISABLE_UNTRACKED_FILES_DIRTY="true"
+
+# 履歴表示に出るコマンド実行時刻のフォーマットを変更する場合は以下を有効にしてください。
+# 次のいずれかから選択、または strftime 形式でカスタム指定できます（`man strftime` 参照）。
+# "mm/dd/yyyy" | "dd.mm.yyyy" | "yyyy-mm-dd"
+# HIST_STAMPS="mm/dd/yyyy"
+
+# 既定の $ZSH/custom 以外のカスタムフォルダを使う場合:
+# ZSH_CUSTOM=/path/to/new-custom-folder
+
+# 読み込みたいプラグインの指定。
+# 標準プラグイン: $ZSH/plugins/
+# カスタムプラグイン: $ZSH_CUSTOM/plugins/ に追加可能
+# 例: plugins=(rails git textmate ruby lighthouse)
+# 入れすぎるとシェルの起動が遅くなるので注意。
+
+# Oh My Zsh が存在するときだけ読み込む
+if [ -s "$ZSH/oh-my-zsh.sh" ]; then
+  source "$ZSH/oh-my-zsh.sh"
+fi
+
+# Tooling (interactive only): zoxide / eza / fd / rg
+if [[ -o interactive ]]; then
+  if command -v zoxide >/dev/null 2>&1; then
+    eval "$(zoxide init zsh)"
+    alias cd='z'
+  fi
+
+  if command -v eza >/dev/null 2>&1; then
+    alias ls='eza --icons --git'
+    alias ll='eza -lah --icons --git'
+    alias la='eza -a --icons --git'
+    alias lt='eza --tree --icons'
+  else
+    # ls をカラー表示 (platform-aware)
+    if ls --color -d . >/dev/null 2>&1; then
+      alias ls='ls --color=auto'
+      alias ll='ls -lah --color=auto'
+    elif ls -G -d . >/dev/null 2>&1; then
+      alias ls='ls -G'
+      alias ll='ls -lah -G'
+    else
+      alias ll='ls -lah'
+    fi
+  fi
+
+  if command -v fd >/dev/null 2>&1; then
+    alias find='fd'
+  elif command -v fdfind >/dev/null 2>&1; then
+    alias fd='fdfind'
+    alias find='fdfind'
+  fi
+
+  if command -v rg >/dev/null 2>&1; then
+    alias grep='rg'
+  fi
+fi
+
+# ユーザー設定
+
+# export MANPATH="/usr/local/man:$MANPATH"
+
+# 言語環境を手動設定する必要がある場合:
+# export LANG=en_US.UTF-8
+
+# IME (日本語入力) 設定
+export DISPLAY=:0
+export GTK_IM_MODULE=ibus
+export QT_IM_MODULE=ibus
+export XMODIFIERS=@im=ibus
+
+# ローカル/リモートで好みのエディタを切り替える例:
+# if [[ -n $SSH_CONNECTION ]]; then
+#   export EDITOR='vim'
+# else
+#   export EDITOR='nvim'
+# fi
+
+# コンパイル時のフラグ例:
+# export ARCHFLAGS="-arch $(uname -m)"
+
+# 個人用エイリアス（Oh My Zsh のライブラリ/プラグイン/テーマより優先）。
+# ここに書いても良いですが、推奨は $ZSH_CUSTOM 配下の .zsh ファイルです。
+# 例:
+# - $ZSH_CUSTOM/aliases.zsh
+# - $ZSH_CUSTOM/macos.zsh
+# 有効なエイリアス一覧は `alias` で確認できます。
+#
+# 例:
+# alias zshconfig="mate ~/.zshrc"
+# alias ohmyzsh="mate ~/.oh-my-zsh"
+
+# プロンプトのカスタマイズ: `p10k configure` を実行するか、~/.p10k.zsh を編集してください。
+[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+
+# bun の補完（bun があるときだけ）
+export BUN_INSTALL="${BUN_INSTALL:-$HOME/.bun}"
+[ -s "$BUN_INSTALL/_bun" ] && source "$BUN_INSTALL/_bun"
+
+# bun の bin を PATH に追加（冪等）
+case ":$PATH:" in
+  *":$BUN_INSTALL/bin:"*) ;;
+  *) export PATH="$BUN_INSTALL/bin:$PATH" ;;
+esac
+
+if command -v mise >/dev/null 2>&1; then
+  eval "$(mise activate zsh)"
+fi
+
+# mise shims help non-interactive shells pick up node/npm/npx
+case ":$PATH:" in
+  *":$HOME/.local/share/mise/shims:"*) ;;
+  *) export PATH="$HOME/.local/share/mise/shims:$PATH" ;;
+esac
+
+# $HOME/.local/bin を PATH に追加（冪等）
+case ":$PATH:" in
+  *":$HOME/.local/bin:"*) ;;
+  *) export PATH="$HOME/.local/bin:$PATH" ;;
+esac
+
+# Rust/Cargo bin を PATH に追加（eza を cargo install する場合など）
+case ":$PATH:" in
+  *":$HOME/.cargo/bin:"*) ;;
+  *) export PATH="$HOME/.cargo/bin:$PATH" ;;
+esac
+
+# pnpm
+# 既存の PNPM_HOME を優先。無ければ XDG_DATA_HOME があれば使用、無ければ $HOME/.local/share/pnpm
+export PNPM_HOME="${PNPM_HOME:-${XDG_DATA_HOME:-$HOME/.local/share}/pnpm}"
+case ":$PATH:" in
+  *":$PNPM_HOME:"*) ;;
+  *) export PATH="$PNPM_HOME:$PATH" ;;
+esac
+# pnpm end
+
+# bun completions
+[ -s "/home/tizze/.bun/_bun" ] && source "/home/tizze/.bun/_bun"
+
+# Custom aliases
+alias br='bun run'
+alias brd='bun run dev'
+alias gc='git clone'
+
+# Codex: quick git branch switcher
+gq() {
+  if ! git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+    echo "gq: not a git repository" >&2
+    return 1
+  fi
+
+  local rand
+  if command -v openssl >/dev/null 2>&1; then
+    rand="$(openssl rand -hex 3 2>/dev/null)"
+  else
+    rand="$(LC_ALL=C tr -dc 'a-f0-9' </dev/urandom 2>/dev/null | head -c 6)"
+  fi
+  [[ -n "$rand" ]] || rand="$RANDOM$RANDOM"
+
+  local name="${1:-wip/$(date +%Y%m%d-%H%M%S)-$rand}"
+  git switch -c "$name"
+}
+
+# Codex: merge origin/main into current branch
+gpm() {
+  if ! git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+    echo "gpm: not a git repository" >&2
+    return 1
+  fi
+  if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
+    echo "usage: gpm [rebase|-r|ff|--ff-only]" >&2
+    return 0
+  fi
+  if [[ "${1:-}" == "rebase" || "${1:-}" == "-r" ]]; then
+    git fetch origin main && git rebase FETCH_HEAD
+  elif [[ "${1:-}" == "ff" || "${1:-}" == "--ff-only" ]]; then
+    git fetch origin main && git merge --ff-only FETCH_HEAD
+  else
+    git fetch origin main && git merge --no-edit FETCH_HEAD
+  fi
+}
+
+. "$HOME/.turso/env"
