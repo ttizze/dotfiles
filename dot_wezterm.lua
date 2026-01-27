@@ -36,6 +36,38 @@ config.ime_preedit_rendering = "Builtin"
 config.enable_tab_bar = true
 config.hide_tab_bar_if_only_one_tab = false
 
+-- タブタイトルをカスタマイズ: ディレクトリ名 + 実行中コマンド
+wezterm.on('format-tab-title', function(tab, tabs, panes, config, hover, max_width)
+  local pane = tab.active_pane
+  local cwd = pane.current_working_dir
+  local shell_title = pane.title or ''
+
+  -- ディレクトリ名を取得
+  local dir_name = ''
+  if cwd then
+    local path = cwd.file_path or tostring(cwd)
+    dir_name = path:match('([^/]+)/?$') or path
+  end
+
+  -- シェルからのタイトル（コマンド名）を取得
+  -- bashrcで「コマンド名」だけを設定するように変更
+  local title = dir_name
+  if shell_title ~= '' and shell_title ~= 'bash' and shell_title ~= dir_name then
+    title = dir_name .. ' | ' .. shell_title
+  end
+
+  return {
+    { Text = ' ' .. title .. ' ' },
+  }
+end)
+
+-- タブ/ウィンドウを閉じるときの確認を無効化
+config.window_close_confirmation = 'NeverPrompt'
+config.skip_close_confirmation_for_processes_named = {
+  'bash', 'sh', 'zsh', 'fish', 'tmux', 'nu', 'cmd.exe', 'pwsh.exe', 'powershell.exe',
+  'wsl.exe', 'wslhost.exe', 'conhost.exe', 'node', 'claude',
+}
+
 -- alt screen（vim等）でのスクロール速度
 config.alternate_buffer_wheel_scroll_speed = 1
 
