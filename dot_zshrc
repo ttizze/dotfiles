@@ -265,6 +265,18 @@ alias br='bun run'
 alias brd='bun run dev'
 alias gc='git clone'
 
+# ghq + fzf でリポジトリに移動
+function repo() {
+  local repo=$(ghq list -p | fzf --preview 'ls -la {}')
+  [ -n "$repo" ] && cd "$repo"
+}
+
+# fzf でプロセスをkill
+function fkill() {
+  local pid=$(ps aux | fzf | awk '{print $2}')
+  [ -n "$pid" ] && kill -9 "$pid"
+}
+
 # Codex: quick git branch switcher
 gq() {
   if ! git rev-parse --is-inside-work-tree >/dev/null 2>&1; then

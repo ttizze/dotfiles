@@ -1,0 +1,909 @@
+{
+  "numStartups": 110,
+  "installMethod": "native",
+  "autoUpdates": false,
+  "hasSeenTasksHint": true,
+  "tipsHistory": {
+    "new-user-warmup": 1,
+    "ide-hotkey": 34,
+    "shift-enter": 103,
+    "memory-command": 96,
+    "theme-command": 99,
+    "enter-to-steer-in-relatime": 100,
+    "todo-list": 101,
+    "# for memory": 36,
+    "install-github-app": 110,
+    "permissions": 110,
+    "plan-mode-for-complex-tasks": 37,
+    "status-line": 107,
+    "drag-and-drop-images": 103,
+    "double-esc-code-restore": 103,
+    "continue": 103,
+    "custom-commands": 105,
+    "shift-tab": 103,
+    "image-paste": 110,
+    "custom-agents": 105,
+    "stickers-command": 31,
+    "rename-conversation": 110,
+    "config-thinking-mode": 31,
+    "ultrathink-keyword": 31,
+    "default-permission-mode-config": 102,
+    "desktop-app": 110,
+    "web-app": 110,
+    "install-slack-app": 107,
+    "btw-side-question": 35,
+    "mobile-app": 97,
+    "guest-passes": 110,
+    "frontend-design-plugin": 103,
+    "colorterm-truecolor": 79,
+    "git-worktrees": 102,
+    "agent-flag": 102
+  },
+  "promptQueueUseCount": 154,
+  "showExpandedTodos": true,
+  "cachedStatsigGates": {
+    "tengu_log_1p_events": true,
+    "tengu_disable_bypass_permissions_mode": false,
+    "code_slack_app_install_banner": false,
+    "tengu_tool_pear": false,
+    "tengu_vscode_review_upsell": false,
+    "tengu_web_tasks": true,
+    "tengu_use_file_checkpoints": true,
+    "tengu_c4w_usage_limit_notifications_enabled": true,
+    "tengu_thinkback": false,
+    "tengu_sumi": true,
+    "tengu_react_vulnerability_warning": false,
+    "tengu_ant_attribution_header_new": true,
+    "tengu_clawd_openfire": false,
+    "tengu_prompt_suggestion": true,
+    "tengu_tool_result_persistence": false,
+    "tengu_year_end_2025_campaign_promo": false,
+    "tengu_session_memory": false
+  },
+  "cachedDynamicConfigs": {
+    "tengu_1p_event_batch_config": {
+      "scheduledDelayMillis": 5000,
+      "maxExportBatchSize": 200,
+      "maxQueueSize": 8192
+    },
+    "tengu-top-of-feed-tip": {
+      "tip": "",
+      "color": ""
+    }
+  },
+  "cachedGrowthBookFeatures": {
+    "strawberry_granite_flag": "N/A",
+    "persimmon_marble_flag": "N/A",
+    "tengu_mcp_tool_search": true,
+    "tengu_disable_bypass_permissions_mode": false,
+    "tengu_tool_pear": false,
+    "tengu_c4w_usage_limit_notifications_enabled": true,
+    "tengu_thinkback": false,
+    "tengu_ant_attribution_header_new": true,
+    "tengu_1p_event_batch_config": {
+      "scheduledDelayMillis": 5000,
+      "maxExportBatchSize": 200,
+      "maxQueueSize": 8192
+    },
+    "tengu_scratch": true,
+    "tengu_log_segment_events": false,
+    "tengu_log_datadog_events": true,
+    "tengu_event_sampling_config": {},
+    "tengu_vscode_review_upsell": false,
+    "tengu_vscode_onboarding": false,
+    "tengu_streaming_tool_execution2": false,
+    "tengu_tool_search_unsupported_models": [
+      "haiku"
+    ],
+    "tengu_opus_default_pro_plan": false,
+    "enhanced_telemetry_beta": false,
+    "tengu_compact_streaming_retry": false,
+    "tengu_pid_based_version_locking": true,
+    "tengu_bash_haiku_prefetch": true,
+    "tengu_session_memory": false,
+    "tengu_sm_compact": false,
+    "tengu_sumi": false,
+    "tengu_react_vulnerability_warning": false,
+    "tengu_accept_with_feedback": true,
+    "tengu_attribution_header": true,
+    "tengu_keybinding_customization": false,
+    "tengu-top-of-feed-tip": {
+      "tip": "",
+      "color": ""
+    },
+    "tengu_code_diff_cli": true,
+    "tengu_post_compact_survey": false,
+    "tengu_claudeai_mcp_connectors": true,
+    "tengu_permission_explainer": false,
+    "tengu_plank_river_frost": "user_intent",
+    "tengu_brass_pebble": false,
+    "tengu_sm_config": {
+      "minimumMessageTokensToInit": 150000,
+      "minimumTokensBetweenUpdate": 40000,
+      "toolCallsBetweenUpdates": 10
+    },
+    "tengu_cache_plum_violet": false,
+    "tengu_file_write_optimization": true,
+    "tengu_plan_mode_interview_phase": false,
+    "tengu_scarf_coffee": false,
+    "tengu_keybinding_customization_release": false,
+    "tengu_marble_kite": false,
+    "tengu_kv7_prompt_sort": false,
+    "tengu_pr_status_cli": false,
+    "tengu_cork_m4q": false,
+    "tengu_plum_vx3": false
+  },
+  "hasSeenStashHint": true,
+  "firstStartTime": "2025-05-31T12:29:28.579Z",
+  "userID": "927462228df4b89fb851696f7c64edfa15e46564f8be6dbfa2ca8239f3cfb7b8",
+  "oauthAccount": {
+    "accountUuid": "028f25d9-26f1-477d-b71f-50ebb8542e31",
+    "emailAddress": "tomoki2757@gmail.com",
+    "organizationUuid": "4b44060d-db8c-44c0-842b-e52211fc826a",
+    "organizationRole": "admin",
+    "workspaceRole": null,
+    "organizationName": "tomoki2757@gmail.com's Organization",
+    "displayName": "tomoki",
+    "hasExtraUsageEnabled": false
+  },
+  "claudeMaxTier": "not_max",
+  "shiftEnterKeyBindingInstalled": true,
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "1.0.6",
+  "projects": {
+    "/home/tizze/program/digital-democracy": {
+      "allowedTools": [],
+      "dontCrawlDirectory": false,
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "ignorePatterns": [],
+      "projectOnboardingSeenCount": 3,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "lastCost": 0.45631585,
+      "lastAPIDuration": 133102,
+      "lastDuration": 237866,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 15163,
+      "lastTotalOutputTokens": 1869,
+      "lastTotalCacheCreationInputTokens": 3009,
+      "lastTotalCacheReadInputTokens": 178731,
+      "lastSessionId": "e22f6eef-b941-4b10-8422-47fcfb167bd1"
+    },
+    "/home/tizze/program/digital-democracy/rice-map": {
+      "allowedTools": [],
+      "dontCrawlDirectory": false,
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "ignorePatterns": [],
+      "projectOnboardingSeenCount": 3,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false
+    },
+    "/home/tizze/program/chromeExtension/eveeve/next": {
+      "allowedTools": [],
+      "dontCrawlDirectory": false,
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 4,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [
+        "page.tsx",
+        "index.tsx",
+        "schema.prisma",
+        "root.tsx",
+        "queries.server.ts"
+      ],
+      "exampleFilesGeneratedAt": 1748786771337
+    },
+    "/home/tizze/program/chromeExtension/eveeve": {
+      "allowedTools": [],
+      "dontCrawlDirectory": false,
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 4,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [
+        "page.tsx",
+        "types.ts",
+        "schema.prisma",
+        "queries.server.ts",
+        "client.tsx"
+      ],
+      "exampleFilesGeneratedAt": 1769062762238,
+      "hasCompletedProjectOnboarding": true,
+      "lastTotalWebSearchRequests": 0,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastAPIDurationWithoutRetries": 222217,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 23304,
+          "outputTokens": 537,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.025988999999999998
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 343,
+          "outputTokens": 9701,
+          "cacheReadInputTokens": 1217648,
+          "cacheCreationInputTokens": 55882,
+          "webSearchRequests": 0,
+          "costUSD": 1.2023265
+        }
+      },
+      "lastCost": 1.2283155000000001,
+      "lastAPIDuration": 222285,
+      "lastToolDuration": 95245,
+      "lastDuration": 84069524,
+      "lastLinesAdded": 15,
+      "lastLinesRemoved": 5,
+      "lastTotalInputTokens": 23647,
+      "lastTotalOutputTokens": 10238,
+      "lastTotalCacheCreationInputTokens": 55882,
+      "lastTotalCacheReadInputTokens": 1217648,
+      "lastSessionId": "fdd77120-f5ab-454e-b685-feeb110514e4"
+    },
+    "/home/tizze/program/digital-democracy/broad-listening-book": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [
+        "02_ブロードリスニングとアンケートの違い、定量分析から定性分析へ.md",
+        "01_ブロードリスニングとは何か？.md",
+        "05_01_安野貴博の取り組み.md",
+        "03_デジタル民主主義とブロードリスニング、新しい民意の届け方.md",
+        "README.MD"
+      ],
+      "exampleFilesGeneratedAt": 1769242633253
+    },
+    "/home/tizze/program/buddhism/gakurin": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 47,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [
+        "page.tsx",
+        "talk-gallery-card.tsx",
+        "for-beginners-section.tsx",
+        "talk-transform.ts",
+        "talks.ts"
+      ],
+      "exampleFilesGeneratedAt": 1769074509729,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 0.739117,
+      "lastAPIDuration": 133834,
+      "lastAPIDurationWithoutRetries": 133729,
+      "lastToolDuration": 13151,
+      "lastDuration": 5165319,
+      "lastLinesAdded": 26,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 21997,
+      "lastTotalOutputTokens": 5754,
+      "lastTotalCacheCreationInputTokens": 37684,
+      "lastTotalCacheReadInputTokens": 635038,
+      "lastTotalWebSearchRequests": 0,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 10503,
+          "outputTokens": 252,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 4142,
+          "webSearchRequests": 0,
+          "costUSD": 0.0169405
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 11494,
+          "outputTokens": 5502,
+          "cacheReadInputTokens": 635038,
+          "cacheCreationInputTokens": 33542,
+          "webSearchRequests": 0,
+          "costUSD": 0.7221765
+        }
+      },
+      "lastSessionId": "ef1eefad-9502-4709-aba1-ae67958bd075",
+      "lastFpsAverage": 0.76,
+      "lastFpsLow1Pct": 83.31
+    },
+    "/home/tizze/program": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 1,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      }
+    },
+    "/home/tizze/program/reimei": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "projectOnboardingSeenCount": 6,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [],
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 37.70828375000003,
+      "lastAPIDuration": 3563234,
+      "lastAPIDurationWithoutRetries": 3562614,
+      "lastToolDuration": 8131396,
+      "lastDuration": 105017862,
+      "lastLinesAdded": 3692,
+      "lastLinesRemoved": 944,
+      "lastTotalInputTokens": 183794,
+      "lastTotalOutputTokens": 159434,
+      "lastTotalCacheCreationInputTokens": 3385313,
+      "lastTotalCacheReadInputTokens": 25001531,
+      "lastTotalWebSearchRequests": 0,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 180552,
+          "outputTokens": 6665,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.21387700000000012
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 3242,
+          "outputTokens": 152769,
+          "cacheReadInputTokens": 25001531,
+          "cacheCreationInputTokens": 3385313,
+          "webSearchRequests": 0,
+          "costUSD": 37.49440675000002
+        }
+      },
+      "lastSessionId": "64e07986-b656-434f-bdca-a80ed951eef2"
+    },
+    "/home/tizze": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 153,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [],
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 0.10731475000000001,
+      "lastAPIDuration": 28744,
+      "lastAPIDurationWithoutRetries": 28724,
+      "lastToolDuration": 166,
+      "lastDuration": 56026,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 3633,
+      "lastTotalOutputTokens": 782,
+      "lastTotalCacheCreationInputTokens": 9795,
+      "lastTotalCacheReadInputTokens": 48842,
+      "lastTotalWebSearchRequests": 0,
+      "lastModelUsage": {
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 28,
+          "outputTokens": 701,
+          "cacheReadInputTokens": 48842,
+          "cacheCreationInputTokens": 9795,
+          "webSearchRequests": 0,
+          "costUSD": 0.10330475
+        },
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 3605,
+          "outputTokens": 81,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.00401
+        }
+      },
+      "lastSessionId": "bd400b01-3d8a-4d55-ab99-33060425d0a0",
+      "lastFpsAverage": 10.47,
+      "lastFpsLow1Pct": 293.86
+    },
+    "/home/tizze/.claude": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 0.26031424999999997,
+      "lastAPIDuration": 54839,
+      "lastAPIDurationWithoutRetries": 54831,
+      "lastToolDuration": 624,
+      "lastDuration": 106203586,
+      "lastLinesAdded": 14,
+      "lastLinesRemoved": 2,
+      "lastTotalInputTokens": 1068,
+      "lastTotalOutputTokens": 2300,
+      "lastTotalCacheCreationInputTokens": 14919,
+      "lastTotalCacheReadInputTokens": 219997,
+      "lastTotalWebSearchRequests": 0,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 997,
+          "outputTokens": 89,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.001442
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 71,
+          "outputTokens": 2211,
+          "cacheReadInputTokens": 219997,
+          "cacheCreationInputTokens": 14919,
+          "webSearchRequests": 0,
+          "costUSD": 0.25887224999999997
+        }
+      },
+      "lastSessionId": "f3c402f0-23a6-4a6c-b735-15ea85580002"
+    },
+    "/home/tizze/program/chromeExtension/eveeve-url-shortening": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [],
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 0.5363757499999999,
+      "lastAPIDuration": 63895,
+      "lastAPIDurationWithoutRetries": 63857,
+      "lastToolDuration": 1126,
+      "lastDuration": 4144597,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 30969,
+      "lastTotalOutputTokens": 1935,
+      "lastTotalCacheCreationInputTokens": 38715,
+      "lastTotalCacheReadInputTokens": 439702,
+      "lastTotalWebSearchRequests": 0,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 30891,
+          "outputTokens": 255,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.032166
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 78,
+          "outputTokens": 1680,
+          "cacheReadInputTokens": 439702,
+          "cacheCreationInputTokens": 38715,
+          "webSearchRequests": 0,
+          "costUSD": 0.5042097499999999
+        }
+      },
+      "lastSessionId": "3d65c85d-f966-467d-9d70-bee57b2b3d16"
+    },
+    "/home/tizze/program/nameraka/droopy/editor": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [
+        "editor.svelte.ts",
+        "App.svelte",
+        "FileEditorPane.svelte",
+        "service.svelte.ts",
+        "FileExplorer.svelte"
+      ],
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "exampleFilesGeneratedAt": 1769404624242,
+      "hasCompletedProjectOnboarding": true
+    },
+    "/home/tizze/program/reimei/deep-transcribe": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "projectOnboardingSeenCount": 981,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [
+        "vite.config.ts",
+        "+server.ts",
+        "+page.svelte",
+        "+layout.svelte",
+        "test.ts"
+      ],
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "exampleFilesGeneratedAt": 1769439302033,
+      "lastCost": 0.00134,
+      "lastAPIDuration": 1185,
+      "lastAPIDurationWithoutRetries": 1184,
+      "lastToolDuration": 0,
+      "lastDuration": 13723,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 1240,
+      "lastTotalOutputTokens": 20,
+      "lastTotalCacheCreationInputTokens": 0,
+      "lastTotalCacheReadInputTokens": 0,
+      "lastTotalWebSearchRequests": 0,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 1240,
+          "outputTokens": 20,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.00134
+        }
+      },
+      "lastSessionId": "5ac7dd58-8bfa-4b08-9d4b-8113a93944c9"
+    },
+    "/home/tizze/ghq/github.com/tizze/color-light": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 18,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 1.0522214500000002,
+      "lastAPIDuration": 244126,
+      "lastAPIDurationWithoutRetries": 244075,
+      "lastToolDuration": 49532,
+      "lastDuration": 23216417,
+      "lastLinesAdded": 96,
+      "lastLinesRemoved": 64,
+      "lastTotalInputTokens": 12794,
+      "lastTotalOutputTokens": 12669,
+      "lastTotalCacheCreationInputTokens": 58051,
+      "lastTotalCacheReadInputTokens": 1021475,
+      "lastTotalWebSearchRequests": 0,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 12516,
+          "outputTokens": 1878,
+          "cacheReadInputTokens": 67102,
+          "cacheCreationInputTokens": 17513,
+          "webSearchRequests": 0,
+          "costUSD": 0.05050745
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 278,
+          "outputTokens": 10791,
+          "cacheReadInputTokens": 954373,
+          "cacheCreationInputTokens": 40538,
+          "webSearchRequests": 0,
+          "costUSD": 1.0017140000000002
+        }
+      },
+      "lastSessionId": "c28a9664-edcd-4bfb-a303-b3ba3fd0fdb0"
+    },
+    "/home/tizze/ghq/github.com/tizze/youtube-text": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 4,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 0,
+      "lastAPIDuration": 0,
+      "lastAPIDurationWithoutRetries": 0,
+      "lastToolDuration": 0,
+      "lastDuration": 3369,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 0,
+      "lastTotalOutputTokens": 0,
+      "lastTotalCacheCreationInputTokens": 0,
+      "lastTotalCacheReadInputTokens": 0,
+      "lastTotalWebSearchRequests": 0,
+      "lastModelUsage": {},
+      "lastSessionId": "c9587e21-39e6-45a1-9aab-d511d262d0db",
+      "exampleFiles": [
+        "+server.ts",
+        "vite.config.ts",
+        "svelte.config.js",
+        "package.json",
+        "package-lock.json",
+        "+server.ts",
+        "vite.config.ts",
+        "svelte.config.js",
+        "package.json",
+        "package-lock.json"
+      ],
+      "exampleFilesGeneratedAt": 1769488981135,
+      "lastFpsAverage": 3.01,
+      "lastFpsLow1Pct": 68.2
+    },
+    "/home/tizze/ghq/github.com/tizze/move-log": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 7,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 1.9912192499999994,
+      "lastAPIDuration": 423717,
+      "lastAPIDurationWithoutRetries": 423656,
+      "lastToolDuration": 60193,
+      "lastDuration": 26207819,
+      "lastLinesAdded": 1777,
+      "lastLinesRemoved": 62,
+      "lastTotalInputTokens": 21330,
+      "lastTotalOutputTokens": 28716,
+      "lastTotalCacheCreationInputTokens": 48915,
+      "lastTotalCacheReadInputTokens": 1910501,
+      "lastTotalWebSearchRequests": 0,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 20405,
+          "outputTokens": 634,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.023575
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 925,
+          "outputTokens": 28082,
+          "cacheReadInputTokens": 1910501,
+          "cacheCreationInputTokens": 48915,
+          "webSearchRequests": 0,
+          "costUSD": 1.9676442500000002
+        }
+      },
+      "lastSessionId": "daefa8b1-c2f6-40a6-803a-07edd890ee8c"
+    }
+  },
+  "statsigModel": {
+    "firstParty": "claude-sonnet-4-20250514",
+    "bedrock": "us.anthropic.claude-sonnet-4-20250514-v1:0",
+    "vertex": "claude-sonnet-4@20250514"
+  },
+  "fallbackAvailableWarningThreshold": 0.5,
+  "changelogLastFetched": 1769579048800,
+  "maxSubscriptionNoticeCount": 0,
+  "hasAvailableMaxSubscription": false,
+  "hasIdeOnboardingBeenShown": {
+    "cursor": true
+  },
+  "subscriptionNoticeCount": 0,
+  "hasAvailableSubscription": false,
+  "lastReleaseNotesSeen": "2.1.20",
+  "sonnet45MigrationComplete": true,
+  "opus45MigrationComplete": true,
+  "s1mAccessCache": {
+    "4b44060d-db8c-44c0-842b-e52211fc826a": {
+      "hasAccess": false,
+      "hasAccessNotAsDefault": false,
+      "timestamp": 1769566086350
+    }
+  },
+  "githubRepoPaths": {
+    "ttizze/evame": [
+      "/home/tizze/program/chromeExtension/eveeve/remotion-example",
+      "/home/tizze/program/chromeExtension/eveeve"
+    ],
+    "ttizze/broad-listening-book": [
+      "/home/tizze/program/digital-democracy/broad-listening-book"
+    ],
+    "ttizze/gakurin": [
+      "/home/tizze/program/buddhism/gakurin"
+    ],
+    "droopyeditor/editor": [
+      "/home/tizze/program/nameraka/droopy/editor"
+    ],
+    "ttizze/deep-transcribe": [
+      "/home/tizze/program/reimei/deep-transcribe"
+    ],
+    "ttizze/color-light": [
+      "/home/tizze/ghq/github.com/tizze/color-light"
+    ],
+    "ttizze/youtube-to-text": [
+      "/home/tizze/ghq/github.com/tizze/youtube-text"
+    ]
+  },
+  "isQualifiedForDataSharing": false,
+  "hasOpusPlanDefault": false,
+  "hasShownOpus45Notice": {
+    "4b44060d-db8c-44c0-842b-e52211fc826a": true
+  },
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": true,
+  "lastPlanModeUse": 1769085530688,
+  "thinkingMigrationComplete": true,
+  "skillUsage": {
+    "refactor": {
+      "usageCount": 7,
+      "lastUsedAt": 1769335424885
+    },
+    "review": {
+      "usageCount": 1,
+      "lastUsedAt": 1768894240291
+    },
+    "chrome-devtools": {
+      "usageCount": 9,
+      "lastUsedAt": 1769439180840
+    },
+    "frontend-design": {
+      "usageCount": 2,
+      "lastUsedAt": 1769219274627
+    },
+    "copywriting": {
+      "usageCount": 1,
+      "lastUsedAt": 1769185601072
+    },
+    "marketing-psychology": {
+      "usageCount": 1,
+      "lastUsedAt": 1769185717325
+    },
+    "remotion-best-practices": {
+      "usageCount": 1,
+      "lastUsedAt": 1769304296174
+    },
+    "next-best-practices": {
+      "usageCount": 2,
+      "lastUsedAt": 1769527771179
+    },
+    "colocation": {
+      "usageCount": 1,
+      "lastUsedAt": 1769527470250
+    }
+  },
+  "opusProMigrationComplete": true,
+  "passesEligibilityCache": {
+    "4b44060d-db8c-44c0-842b-e52211fc826a": {
+      "eligible": true,
+      "referral_code_details": {
+        "code": "AUQQoSwK0Q",
+        "campaign": "claude_code_guest_pass",
+        "referral_link": "https://claude.ai/referral/AUQQoSwK0Q"
+      },
+      "referrer_reward": null,
+      "timestamp": 1769566085610
+    }
+  },
+  "groveConfigCache": {
+    "028f25d9-26f1-477d-b71f-50ebb8542e31": {
+      "grove_enabled": true,
+      "timestamp": 1769487879552
+    }
+  },
+  "passesUpsellSeenCount": 3,
+  "cachedChromeExtensionInstalled": false,
+  "passesLastSeenCampaign": "claude_code_guest_pass",
+  "autoUpdatesProtectedForNative": true,
+  "feedbackSurveyState": {
+    "lastShownTime": 1769479436834
+  }
+}
